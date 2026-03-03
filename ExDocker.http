@@ -1,0 +1,6 @@
+@ExDocker_HostAddress = http://localhost:8082
+
+GET {{ExDocker_HostAddress}}/api/time
+Accept: application/json
+
+###
